@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "balanced_diet",
+  "version": "${version}",
+  "name": "Balanced Diet",
+  "description": "True nourishment comes from variety. Discover new foods to grow stronger.",
+  "authors": ["Kamorzy"],
+  "contact": {
+    "repo": "https://github.com/Kamorzy/Balanced-Diet"
+  },
+  "license": "LGPLv3",
+  "icon": "assets/balanced_diet/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "kamorzy.balanced_diet.BalancedDietModEntry"
+    ]
+  },
+  "mixins": [
+    "balanced_diet.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.5",
+    "fabric-api": "*",
+    "java": ">=25",
+    "minecraft": ">=26.1"
+  }
+}
